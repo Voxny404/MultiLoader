@@ -20,13 +20,13 @@ This project scans folders in the parent directory for `index.js` files, prompts
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Voxny404/MultiLoader.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd <project-directory>
+cd MultiLoader
 ```
 
 
